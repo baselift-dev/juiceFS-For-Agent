@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Non-production cryptographic fixtures required by tests"
+paths = [
+  '''(?:^|/)pkg/meta/metadata(?:-sub)?\.sample$''',
+  '''(?:^|/)pkg/object/encrypt_test\.go$''',
+]

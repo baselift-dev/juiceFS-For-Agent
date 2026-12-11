@@ -1,0 +1,27 @@
+{
+  "name": "juicefs",
+  "version": "1.0.0",
+  "author": "Juicedata",
+  "license": "Apache-2.0",
+  "scripts": {
+    "autocorrect-lint": "autocorrect --lint ./docs/ README*.md",
+    "autocorrect-lint-fix": "autocorrect --fix ./docs/ README*.md",
+    "check-broken-link": "./node_modules/.bin/remark --quiet --frail ./docs/ README*.md",
+    "markdown-lint": "./node_modules/.bin/markdownlint-cli2 './docs/**/*.md' README*.md",
+    "markdown-lint-fix": "./node_modules/.bin/markdownlint-cli2 --fix './docs/**/*.md' README*.md"
+  },
+  "remarkConfig": {
+    "plugins": [
+      "remark-validate-links-heading-id",
+      "remark-validate-links"
+    ]
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.23.1",
+    "markdownlint-rule-enhanced-proper-names": "^0.0.1",
+    "markdownlint-rule-no-trailing-slash-in-links": "^0.0.2",
+    "remark-cli": "^12.0.1",
+    "remark-validate-links": "^13.1.0",
+    "remark-validate-links-heading-id": "^0.0.3"
+  }
+}
